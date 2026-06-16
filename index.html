@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám Phá Cấu Trúc HTML Chuẩn</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="container">
+      <h1>Hành Trình HTML Đầu Tiên</h1>
+      <p>Mini-project 1: Giải thích cấu trúc tài liệu HTML5 tiêu chuẩn</p>
+    </div>
+  </header>
+
+  <main class="main-content container">
+    
+    <section class="articles">
+      
+      <article class="card" id="doctype">
+        <h2>1. Thẻ <code>&lt;!DOCTYPE html&gt;</code></h2>
+        <p>Đây không phải là một thẻ HTML thông thường, mà là một <strong>lời khai báo</strong> cho trình duyệt web biết rằng tài liệu này đang sử dụng phiên bản <strong>HTML5</strong> mới nhất. Nó giúp trình duyệt hiển thị trang web một cách nhất quán và chính xác.</p>
+      </article>
+
+      <article class="card" id="html">
+        <h2>2. Thẻ <code>&lt;html&gt;</code></h2>
+        <p>Thẻ này đóng vai trò là <strong>gốc (root)</strong> của toàn bộ tài liệu. Tất cả các thẻ khác (ngoại trừ DOCTYPE) đều phải nằm bên trong cặp thẻ <code>&lt;html&gt;</code> và <code>&lt;/html&gt;</code>. Thuộc tính <code>lang="vi"</code> dùng để khai báo ngôn ngữ chính của trang là tiếng Việt.</p>
+      </article>
+
+      <article class="card" id="head">
+        <h2>3. Thẻ <code>&lt;head&gt;</code></h2>
+        <p>Mục này chứa các <strong>thông tin cấu hình (metadata)</strong> của trang web. Những thông tin này phục vụ cho trình duyệt và các bộ máy tìm kiếm (SEO) chứ không hiển thị trực tiếp cho người dùng xem. Ví dụ: cấu hình bộ mã chữ tiếng Việt <code>meta charset="UTF-8"</code>, tiêu đề trang <code>&lt;title&gt;</code>, hoặc liên kết file CSS.</p>
+      </article>
+
+      <article class="card" id="body">
+        <h2>4. Thẻ <code>&lt;body&gt;</code></h2>
+        <p>Đây là <strong>phần thân</strong> của trang web. Tất cả những gì bạn viết ở đây như văn bản, hình ảnh, bảng biểu, danh sách, hay video... đều sẽ được <strong>hiển thị trực tiếp</strong> lên màn hình để người dùng tương tác.</p>
+      </article>
+
+    </section>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h3>Mục Lục Nhanh</h3>
+        <ul>
+          <li><a href="#doctype">Khai báo DOCTYPE</a></li>
+          <li><a href="#html">Thẻ gốc html</a></li>
+          <li><a href="#head">Thẻ cấu hình head</a></li>
+          <li><a href="#body">Thẻ hiển thị body</a></li>
+        </ul>
+      </div>
+
+      <div class="widget">
+        <h3>Trạng Thái Dự Án</h3>
+        <p>Trạng thái: <span class="badge success">Hoàn thành</span></p>
+        <button id="btn-quiz">Làm bài trắc nghiệm nhanh</button>
+        <p id="quiz-result" class="hidden"></p>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+      <p>&copy; 2026 Cá nhân hóa bởi bạn. Dự án học tập chuẩn mã nguồn mở GitHub.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
